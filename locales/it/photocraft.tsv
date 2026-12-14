@@ -75,21 +75,21 @@
 	90° Counter Clockwise	90° antiorario
 	95%	95%
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PR, {commits} commit, +{added} / −{deleted} righe (Δ {delta}), +{binAdded} / −{binDeleted} risorse binarie, {first} – {last}
-	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	Un livello Sfondo non può essere spostato, riordinato o ricevere un metodo di fusione o un'opacità diversi. Convertilo in un livello normale per fare queste modifiche.
-	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	Un'abbondanza così larga non lascia immagine all'interno del formato rifilato. Usa una larghezza di {limit} {unit} o meno.
-	A brush preset keeps the brush tip and its settings and is listed in the Brushes panel.	Un predefinito pennello conserva la punta del pennello e le sue impostazioni ed è elencato nel pannello Pennelli.
+	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	Un livello Sfondo non può essere spostato o riordinato. Per farlo o per modificarne il metodo di fusione o l'opacità, convertilo in un livello normale.
+	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	Con questa abbondanza non resta alcuna parte dell'immagine entro la linea di rifilo. Imposta un'abbondanza di {limit} {unit} o meno.
+	A brush preset keeps the brush tip and its settings and is listed in the Brushes panel.	Un predefinito pennello memorizza la punta e le relative impostazioni. Lo trovi nel pannello Pennelli.
 	A brush preset with this name already exists	Esiste già un predefinito pennello con questo nome
-	A connected scanner or camera is not found either; importing through WIA is not available in this version.	Non è stato trovato nemmeno uno scanner o una fotocamera collegati; l'importazione tramite WIA non è disponibile in questa versione.
+	A connected scanner or camera is not found either; importing through WIA is not available in this version.	Nemmeno la ricerca di scanner e fotocamere collegati ha dato risultati. L'importazione tramite WIA non è disponibile in questa versione.
 	A frame supports affine transforms; select its image for perspective transforms	Una cornice supporta trasformazioni affini; selezionate la sua immagine per le trasformazioni prospettiche
 	A frame supports affine transforms; select its image to warp it	Una cornice supporta trasformazioni affini; selezionate la sua immagine per alterarla
 	A picked document is no longer a grayscale document of the same size.	Uno dei documenti scelti non è più un documento in scala di grigio delle stesse dimensioni.
 	A picked document is no longer open.	Uno dei documenti scelti non è più aperto.
-	A Save Images is still running	È ancora in corso un Salva immagini
+	A Save Images is still running	È ancora in corso un salvataggio di immagini
 	A save to {name} is still running; try again when it finishes	Un salvataggio in {name} è ancora in corso; riprova quando termina
-	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	il contenuto di un oggetto avanzato è aperto per la modifica; chiudi il documento del contenuto (salvalo prima per mantenerne le modifiche) prima di convertirlo
-	A tool preset keeps the tool together with its options.	Un predefinito strumento conserva lo strumento insieme alle sue opzioni.
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	il contenuto dell'oggetto avanzato è aperto per la modifica. Per convertirlo, chiudi il documento in cui lo stai modificando. Salva prima quel documento se vuoi conservare le modifiche
+	A tool preset keeps the tool together with its options.	Un predefinito strumento memorizza lo strumento e le relative opzioni.
 	A tool preset with this name already exists	Esiste già un predefinito strumento con questo nome
-	a Type Path takes no pasted components	un tracciato testo non accetta componenti incollati
+	a Type Path takes no pasted components	un tracciato di testo non accetta componenti incollati
 	A:	A:
 	About PhotoCraft	Informazioni su PhotoCraft
 	About {app}	Informazioni su {app}
@@ -171,7 +171,7 @@
 	AI Integrations	Integrazioni IA
 	AI Integrations…	Integrazioni IA…
 smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded source; format-specific features may change.	Il contenuto AI/PDF/EPS verrà modificato come SVG. Il salvataggio sostituisce la sorgente incorporata; le caratteristiche specifiche del formato potrebbero cambiare.
-	Airbrush Pressure Flow	Aerografo pressione flusso
+	Airbrush Pressure Flow	Aerografo con flusso a pressione
 	Airbrush Soft	Aerografo morbido
 	Airbrush: keeps depositing paint while the pointer rests.	Aerografo: continua a depositare vernice mentre il puntatore è fermo.
 	Airbrush: keeps painting while the pointer rests.	Aerografo: continua a dipingere mentre il puntatore è fermo.
@@ -222,14 +222,14 @@ cameraRaw	Amount	Quantità
 	Animation Options	Opzioni animazione
 	Anisotropic	Anisotropico
 	Another file operation is active in this folder. Try again when it finishes.	In questa cartella è in corso un'altra operazione sui file. Riprova quando è terminata.
-	Answer the layer warning to continue	Rispondi all'avviso sul livello per continuare
-	Answer the open question first, then add the tool preset again.	Prima rispondi alla domanda aperta, poi aggiungi di nuovo il predefinito strumento.
+	Answer the layer warning to continue	Rispondi all'avviso relativo al livello per continuare
+	Answer the open question first, then add the tool preset again.	Rispondi prima alla richiesta di conferma, poi aggiungi di nuovo il predefinito strumento.
 	Answer the unsaved-changes prompt first	Rispondi prima all'avviso modifiche non salvate
 	Anti-Alias	Anti-alias
 	Anti-alias	Anti-alias
 	Anti-aliased	Con antialiasing
 	Anti-aliasing method	Metodo anti-alias
-	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	A queste dimensioni di stampa qualsiasi abbondanza non lascia immagine all'interno del formato rifilato. Inserisci 0 {unit} per nessuna abbondanza.
+	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	A queste dimensioni di stampa, anche un'abbondanza minima non lascerebbe alcuna immagine entro la linea di rifilo. Per stampare senza abbondanza, inserisci 0 {unit}.
 	Aperture	Apertura diaframma
 shape	Appearance	Aspetto
 	Appearance (Layer Style)	Aspetto (stile livello)
@@ -281,7 +281,7 @@ cameraRaw	Aqua	Acqua
 	Artboards to Files	Tavole da disegno in file
 	Artboards to Files…	Tavole da disegno in file…
 	Artboards to PDF	Tavole da disegno in PDF
-	Artboards To PDF was successful.	Tavole da disegno in PDF completato correttamente.
+	Artboards To PDF was successful.	Esportazione delle tavole da disegno in PDF completata.
 	Artboards to PDF…	Tavole da disegno in PDF…
 	Artboard…	Tavola da disegno…
 	ArtCraft Website	Sito web ArtCraft
@@ -496,7 +496,7 @@ fontWeight	Bold	Grassetto
 	Camera Model	Modello fotocamera
 	Cancel (Esc)	Annulla (Esc)
 	Cancel any current edits (Esc)	Annulla modifiche correnti (Esc)
-	Cancel could not take back the replacements: other changes came after them.	Annulla non ha potuto ritirare le sostituzioni: dopo di esse sono state fatte altre modifiche.
+	Cancel could not take back the replacements: other changes came after them.	Impossibile annullare le sostituzioni perché sono state apportate altre modifiche dopo di esse.
 	Cancel current crop operation  (Esc)	Annulla operazione ritaglio corrente (Esc)
 	Cancel opening	Annulla apertura
 	Cancel transform	Annulla trasformazione
@@ -567,17 +567,17 @@ fontWeight	Bold	Grassetto
 	Choose a format that keeps it, such as Photoshop (PSD), or save a copy.	Scegli un formato che conservi tutto, come Photoshop (PSD), oppure salva una copia.
 	Choose a gradient file (.grd).	Scegli un file di sfumature (.grd).
 	Choose a new shortcut for this command, or leave it without one.	Scegli una nuova scorciatoia per questo comando o lascialo senza.
-	Choose a patch mode	Scegli un metodo della toppa
+	Choose a patch mode	Scegli una modalità per lo strumento Toppa
 	Choose an action to run.	Scegli un'azione da eseguire.
-	Choose an unused filename with Save As while the update is active.	Scegli un nome di file non usato con Salva con nome mentre l'aggiornamento è attivo.
-	Choose files for batch lens correction.	Scegli i file per la correzione lente in batch.
+	Choose an unused filename with Save As while the update is active.	Finché è in corso l'aggiornamento, usa Salva con nome e scegli un nome di file libero.
+	Choose files for batch lens correction.	Scegli i file per la correzione della lente in batch.
 	Choose Folder	Scegli cartella
 	Choose package destination	Scegli la destinazione del pacchetto
 	Choose Stack Mode:	Scegli modalità pila:
-	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Scegli due o più file da una serie di esposizioni da unire per creare un'immagine ad alta gamma dinamica.
+	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Scegli almeno due file della stessa serie di esposizioni da unire in un'immagine ad alta gamma dinamica.
 	Choose two or more files to load into an image stack.	Scegli due o più file da caricare in una pila di immagini.
 	Choose two or more files to merge	Scegli due o più file da unire
-	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	Scegli se lo strumento Rimuovi può usare l'IA generativa. Automatico decide in base alla scena
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	Scegli se lo strumento Rimuovi può usare l'IA generativa. Con «Automatico», lo strumento decide in base alla scena
 	Choose...	Scegli...
 	Chrome	Cromo
 	CIE RGB	CIE RGB
@@ -608,10 +608,10 @@ cameraRaw	Clarity	Chiarezza
 	Click an anchor point to delete it · {alt}-click a segment to add one	Fai clic su un punto di ancoraggio per eliminarlo · {alt}-clic su un segmento per aggiungerne uno
 	Click image to choose new color	Fai clic sull'immagine per scegliere un nuovo colore
 	Click or drag over the image to enlarge it. The options bar sets the zoom direction.	Fai clic o trascina sull'immagine per ingrandirla. La barra delle opzioni imposta la direzione dello zoom.
-	Click outside the text to accept it; Escape, or Command and period, discard the edit.	Fai clic fuori dal testo per accettarlo; Esc, o Comando e punto, annullano la modifica.
-	Click outside the text to accept it; Escape, or Ctrl and period, discard the edit.	Fai clic fuori dal testo per accettarlo; Esc, o Ctrl e punto, annullano la modifica.
-	Click outside the text, or press Escape, to accept it; Command and period discard the edit.	Fai clic fuori dal testo, o premi Esc, per accettarlo; Comando e punto annullano la modifica.
-	Click outside the text, or press Escape, to accept it; Ctrl and period discard the edit.	Fai clic fuori dal testo, o premi Esc, per accettarlo; Ctrl e punto annullano la modifica.
+	Click outside the text to accept it; Escape, or Command and period, discard the edit.	Fai clic fuori dal testo per confermare la modifica. Per annullarla, premi Esc oppure Comando + punto.
+	Click outside the text to accept it; Escape, or Ctrl and period, discard the edit.	Fai clic fuori dal testo per confermare la modifica. Per annullarla, premi Esc oppure Ctrl + punto.
+	Click outside the text, or press Escape, to accept it; Command and period discard the edit.	Fai clic fuori dal testo o premi Esc per confermare la modifica. Per annullarla, premi Comando + punto.
+	Click outside the text, or press Escape, to accept it; Ctrl and period discard the edit.	Fai clic fuori dal testo o premi Esc per confermare la modifica. Per annullarla, premi Ctrl + punto.
 	Click sets foreground · right-click sets background	Clic imposta primo piano · clic destro imposta sfondo
 	Click the first point or press {key} to close · Esc cancels	Fai clic sul primo punto o premi {key} per chiudere · Esc annulla
 	Click the first point or press {key} to close · {del} removes a point · Esc cancels	Fai clic sul primo punto o premi {key} per chiudere · {del} rimuove un punto · Esc annulla
@@ -637,14 +637,14 @@ cameraRaw	Clarity	Chiarezza
 	Click to place · Alt-click or drag off-canvas to remove	Fai clic per posizionare · Alt-clic o trascina fuori dal quadro per rimuovere
 	Click to restore the current color	Clic per ripristinare il colore corrente
 	Click to sample the foreground color  ·  {key}-click for background	Clic per campionare colore primo piano · {key}-clic per sfondo
-	Click to set the first fastening point; Shift, Alt and Ctrl add options.	Fai clic per impostare il primo punto di fissaggio; Maiusc, Alt e Ctrl aggiungono opzioni.
-	Click to set the first fastening point; Shift, Option and Command add options.	Fai clic per impostare il primo punto di fissaggio; Maiusc, Opzione e Comando aggiungono opzioni.
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	Fai clic per impostare il primo punto di ancoraggio. Maiusc, Alt e Ctrl offrono altre opzioni.
+	Click to set the first fastening point; Shift, Option and Command add options.	Fai clic per impostare il primo punto di ancoraggio. Maiusc, Opzione e Comando offrono altre opzioni.
 	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	Clic per ingrandire · {key}-clic per ridurre · trascina dx/sx per zoom
 	Click to zoom in  ·  ⌥-click to zoom out	Clic per ingrandire · ⌥-clic per ridurre
-	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	Fai clic per ingrandire, o trascina un riquadro per ingrandire quell'area.  Alt e Ctrl danno altre opzioni.
-	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	Fai clic per ingrandire, o trascina un riquadro per ingrandire quell'area.  Opzione e Comando danno altre opzioni.
-	Click to zoom out. Alt and Ctrl give more options.	Fai clic per ridurre. Alt e Ctrl danno altre opzioni.
-	Click to zoom out. Option and Command give more options.	Fai clic per ridurre. Opzione e Comando danno altre opzioni.
+	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	Fai clic per ingrandire o traccia un riquadro per ingrandire solo quell'area. Alt e Ctrl offrono altre opzioni.
+	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	Fai clic per ingrandire o traccia un riquadro per ingrandire solo quell'area. Opzione e Comando offrono altre opzioni.
+	Click to zoom out. Alt and Ctrl give more options.	Fai clic per ridurre lo zoom. Alt e Ctrl offrono altre opzioni.
+	Click to zoom out. Option and Command give more options.	Fai clic per ridurre lo zoom. Opzione e Comando offrono altre opzioni.
 	Click with the Note tool to add a note.	Fai clic con lo strumento Nota per aggiungere una nota.
 	Click, then move along an edge · click to fasten a point · {alt}-click for a straight segment · double-click to close	Fai clic e segui un bordo · fai clic per fissare un punto · {alt}-clic per un segmento dritto · doppio clic per chiudere
 	Click: corner · Drag: smooth · Click first point: close · {key} finish · Esc cancel	Clic: angolo · Trascina: morbido · Clic primo punto: chiudi · {key} termina · Esc annulla
@@ -659,7 +659,7 @@ cameraRaw	Clarity	Chiarezza
 	Clipped	Ritagliato
 	Clipping Path	Tracciato di ritaglio
 	Clipping Path…	Tracciato di ritaglio…
-	Clockwise	Orario
+	Clockwise	In senso orario
 	Clone Source	Origine clone
 	Clone source set at {x}, {y}	Sorgente clone impostata in {x}, {y}
 	Clone source {n} ({key}-click with Clone Stamp to set)	Sorgente clone {n} ({key}-clic con Timbro clone per impostare)
@@ -729,7 +729,7 @@ cameraRaw	Color Mixer	Miscelatore colore
 	Color Picker (Fill Color)	Selettore colore (Colore di riempimento)
 	Color Picker (Foreground Color)	Selettore colore (colore primo piano)
 	Color Picker (Layer Style Color)	Selettore colore (colore dello stile livello)
-	Color Picker (Satin Color)	Selettore colore (colore raso)
+	Color Picker (Satin Color)	Selettore colore (colore dell'effetto Raso)
 	Color Picker (Solid Color)	Selettore colore (tinta unita)
 	Color Picker (Stroke Color)	Selettore colore (Colore della traccia)
 	Color Picker (Text Color)	Selettore colore (Colore del testo)
@@ -807,8 +807,8 @@ cameraRaw	Contrast	Contrasto
 	Contributors	Collaboratori
 	Contributors: {contributors} · Commits: {commits}	Collaboratori: {contributors} · Commit: {commits}
 	Control	Controllo
-	Control how closely the patch preserves edges and texture	Controlla quanto la toppa preserva bordi e texture
-	Control how much the patch color adapts to its surroundings	Controlla quanto il colore della toppa si adatta all'area circostante
+	Control how closely the patch preserves edges and texture	Regola quanto la toppa conserva i bordi e la texture
+	Control how much the patch color adapts to its surroundings	Regola quanto il colore della toppa si adatta a quelli circostanti
 	Control port	Porta controllo
 	Control:	Controllo:
 	Conté Crayon	Matita Conté
@@ -832,9 +832,9 @@ cameraRaw	Contrast	Contrasto
 	Convert to srgb	Converti in sRGB
 	Convert to the working space ({profile})	Converti in spazio di lavoro ({profile})
 	Convert to Working CMYK	Converti in CMYK di lavoro
-	Convert to Working Gray	Converti in Grigio di lavoro
+	Convert to Working Gray	Converti in scala di grigi di lavoro
 	Convert to Working RGB	Converti in RGB di lavoro
-	Converted to layers. Smart filters that could not be kept were discarded: {count}	Convertito in livelli. Filtri avanzati scartati perché non è stato possibile mantenerli: {count}
+	Converted to layers. Smart filters that could not be kept were discarded: {count}	Conversione in livelli completata. Filtri avanzati scartati perché non era possibile mantenerli: {count}
 	Cool	Freddo
 	Cooling L B B	Filtro freddo (LBB)
 	Cooling80	Filtro freddo (80)
@@ -865,7 +865,7 @@ cameraRaw	Contrast	Contrasto
 	Could not rename the action: {error}	Impossibile rinominare l'azione: {error}
 	Could not transform because the layer is locked.	Impossibile trasformare perché il livello è bloccato.
 	Could not transform: the layer is empty	Impossibile trasformare: livello vuoto
-	Could not use Free Transform because the layer has no bounds to transform.	Impossibile usare Trasformazione libera perché il livello non ha limiti da trasformare.
+	Could not use Free Transform because the layer has no bounds to transform.	Impossibile usare Trasformazione libera perché il livello non ha un riquadro di delimitazione.
 	Could not use Perspective Warp: the layer is empty	Impossibile usare Altera prospettiva: livello vuoto
 	Could not use Puppet Warp: no opaque pixels	Impossibile usare Altera marionetta: nessun pixel opaco
 	Could not use Puppet Warp: the layer is empty	Impossibile usare Altera marionetta: livello vuoto
@@ -876,7 +876,7 @@ cameraRaw	Contrast	Contrasto
 	Could not use the patch tool because the layer is locked.	Impossibile usare lo strumento Toppa perché il livello è bloccato.
 	Could not use the patch tool because the selected area is empty.	Impossibile usare lo strumento Toppa perché l'area selezionata è vuota.
 	Could not use the patch tool because the target layer is hidden.	Impossibile usare lo strumento Toppa perché il livello di destinazione è nascosto.
-	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	Impossibile usare lo strumento Taglierina prospettica perché il punto centrale non è posizionato correttamente o gli angoli non sono selezionati correttamente.
+	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	Impossibile usare la Taglierina prospettica perché il punto centrale è fuori posizione o la selezione degli angoli non è corretta.
 	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Impossibile usare il pennello correttivo al volo perché non funziona con immagini in Colore indicizzato (converti l'immagine in modalità Colore RGB per modificarla).
 	Could not write {name}: {error}	Impossibile scrivere {name}: {error}
 	Couldn't open {name}: {error}	Impossibile aprire {name}: {error}
@@ -1006,7 +1006,7 @@ cameraRaw	Curve	Curva
 	Dark Rough	Ruvido scuro
 	Dark Strokes	Tracce scure
 	Darken Amount	Quantità di scurimento
-	Darken Amount:	Quantità scurimento:
+	Darken Amount:	Intensità di scurimento:
 	Darken Interface	Scurisci interfaccia
 	Darken Only	Scurisci soltanto
 	Darker Color	Colore più scuro
@@ -1018,8 +1018,8 @@ cameraRaw	Darks	Toni scuri
 	Dashed	Tratteggiato
 	Dashed line	Linea tratteggiata
 	Dashed lines	Linee tratteggiate
-	Data Point Selection	Selezione punto dati
-	Data set {set} has more values than the first line has names.	Il set di dati {set} ha più valori di quanti nomi ci siano nella prima riga.
+	Data Point Selection	Selezione dei punti dati
+	Data set {set} has more values than the first line has names.	Il set di dati {set} contiene più valori dei nomi indicati nella prima riga.
 	Data set {set} lacks a value for at least one variable.	Al set di dati {set} manca il valore di almeno una variabile.
 	Data Set: {name}  ({index}/{total})	Set di dati: {name}  ({index}/{total})
 	Data Sets as Files	Set di dati come file
@@ -1031,7 +1031,7 @@ cameraData	Date Taken	Data di scatto
 	DDS Import	Importa DDS
 	DDS Options	Opzioni DDS
 	De-Interlace…	Deinterlaccia…
-	Decide how the frame and its content fit in relation to each other	Decidi come cornice e contenuto si adattano l'una all'altro
+	Decide how the frame and its content fit in relation to each other	Scegli come adattare la cornice e il suo contenuto tra loro
 	Decontaminate	Decontamina
 	Decontaminate Colors	Decontamina colori
 	Decorative	Decorativo
@@ -1220,15 +1220,15 @@ cameraRaw	Detail	Dettaglio
 	Drag to move the color sampler; Option deletes it.	Trascina per spostare il campionatore colore; Opzione lo elimina.
 	Drag to move the layer	Trascina per spostare il livello
 	Drag to move the layer or a copy of the selection.	Trascina per spostare il livello o una copia della selezione.
-	Drag to move the layer or selection in 45 degree steps.	Trascina per spostare il livello o la selezione a passi di 45 gradi.
+	Drag to move the layer or selection in 45 degree steps.	Trascina per spostare il livello o la selezione a incrementi di 45°.
 	Drag to move the layer or selection.	Trascina per spostare il livello o la selezione.
 	Drag to move the selected path	Trascina per spostare il tracciato selezionato
 	Drag to paint with the foreground color. Shift, Alt and Ctrl change the brush options.	Trascina per dipingere con il colore di primo piano. Maiusc, Alt e Ctrl cambiano le opzioni del pennello.
 	Drag to paint with the foreground color. Shift, Option and Command change the brush options.	Trascina per dipingere con il colore di primo piano. Maiusc, Opzione e Comando cambiano le opzioni del pennello.
 	Drag to pan  ·  hold Space with any tool	Trascina per panoramica · tieni premuto Spazio con qualsiasi strumento
 	Drag to pan · Scroll to zoom · Double-click to fit	Trascina per spostare · Scorri per ingrandire · Doppio clic per adattare
-	Drag to scroll the image in any direction.  Alt and Ctrl give more options	Trascina per scorrere l'immagine in qualsiasi direzione.  Alt e Ctrl danno altre opzioni
-	Drag to scroll the image in any direction.  Option and Command give more options	Trascina per scorrere l'immagine in qualsiasi direzione.  Opzione e Comando danno altre opzioni
+	Drag to scroll the image in any direction.  Alt and Ctrl give more options	Trascina per far scorrere l'immagine in qualsiasi direzione. Alt e Ctrl offrono altre opzioni
+	Drag to scroll the image in any direction.  Option and Command give more options	Trascina per far scorrere l'immagine in qualsiasi direzione. Opzione e Comando offrono altre opzioni
 	Drag: draw freehand · Release on the start point: close	Trascina: disegna a mano libera · Rilascia sul punto iniziale: chiudi
 	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	Trascina: disegna a mano libera · {alt}-clic: segmento retto · Rilascia sul punto iniziale: chiudi
 	Draw to modify the curve	Disegna per modificare la curva
@@ -1236,9 +1236,9 @@ cameraRaw	Detail	Dettaglio
 	Driver: {driver}	Driver: {driver}
 	Drop an image or PSD anywhere to open it.	Trascina un'immagine o PSD ovunque per aprirlo.
 	Drop shadow	Ombra esterna
-	Dry Bristle	Setole secche
+	Dry Bristle	Setole asciutte
 	Dry Brush	Pennello asciutto
-	Dry Media Brushes	Pennelli per media asciutti
+	Dry Media Brushes	Pennelli per tecniche a secco
 	Dual Axis	Doppio asse
 	Dual Brush	Pennello doppio
 	Dual Grain	Doppia grana
@@ -1331,7 +1331,7 @@ cameraRaw	Effects	Effetti
 	Equalize Entire Image Based On Selected Area	Equalizza l'intera immagine in base all'area selezionata
 	Equalize Selected Area Only	Equalizza solo l'area selezionata
 	Erase only contiguous pixels	Cancella solo i pixel contigui
-	Erase to History is unavailable because the canvas and history source have different sizes.	Cancella in base alla storia non è disponibile perché la tela e l'origine della storia hanno dimensioni diverse.
+	Erase to History is unavailable because the canvas and history source have different sizes.	Non puoi cancellare ripristinando dalla cronologia perché la tela e lo stato di origine hanno dimensioni diverse.
 	Erase with Brush or Pencil (hold)	Cancella con Pennello o Matita (tieni premuto)
 	eraser	gomma
 	Error File	File di errori
@@ -1358,7 +1358,7 @@ cameraRaw	Effects	Effetti
 	Export clipboard	Esporta appunti
 	Export Contents	Esporta contenuto
 	Export Contents…	Esporta contenuto…
-	Export files to an assets folder next to the current document	Esporta i file in una cartella di risorse accanto al documento corrente
+	Export files to an assets folder next to the current document	Esporta i file in una cartella con suffisso -assets nella stessa posizione del documento corrente
 	Export Image	Esporta immagine
 	Export Layers To Files	Esporta livelli in file
 	Export Preferences	Preferenze di esportazione
@@ -1478,7 +1478,7 @@ layers	Fill:	Riempimento:
 	Filter Options	Opzioni filtro
 @id	filter.sharpen.sharpen	Contrasta
 	Filter:	Filtro:
-	Find a match before changing it	Trova una corrispondenza prima di cambiarla
+	Find a match before changing it	Trova una corrispondenza prima di sostituirla
 	Find and Replace Text	Trova e sostituisci testo
 	Find and Replace Text is not available right now	Trova e sostituisci testo non è disponibile al momento
 	Find and Replace Text…	Trova e sostituisci testo…
@@ -1608,7 +1608,7 @@ cameraData	Focal Length (35 mm)	Lunghezza focale (35 mm)
 	Generator enabled	Generatore abilitato
 	Generators	Generatori
 	Generic	Generico
-	Geometric	Geometrico
+	Geometric	Motivi geometrici
 	Gif	GIF
 cameraRaw	Global	Globale
 	Global Light	Luce globale
@@ -1628,7 +1628,7 @@ cameraRaw	Global	Globale
 	Go to Layer	Vai al livello
 	Golden Ratio	Sezione aurea
 	Golden Spiral	Spirale aurea
-	Gouache Flat	Guazzo piatto
+	Gouache Flat	Guazzo, pennello piatto
 	GPS	GPS
 	GPU	GPU
 	GPU acceleration could not continue. Your documents are unchanged.	Accelerazione GPU non ha potuto continuare. I documenti sono invariati.
@@ -1715,7 +1715,7 @@ cameraRaw	Green	Verdi
 	Gutter	Spazio
 	H	A
 	Half Round	Semicerchio
-	Halftone Dots	Punti mezzetinte
+	Halftone Dots	Punti a mezzatinta
 	Halftone Screen	Retino mezzetinte
 	Hand Tool (hold)	Strumento Mano (tieni premuto)
 	Handwritten	Scrittura a mano
@@ -1723,9 +1723,9 @@ cameraRaw	Green	Verdi
 	Hard Pencil	Matita dura
 	Hard Round	Rotondo duro
 	Hard Round Fine	Rotondo duro fine
-	Hard Round Pressure Opacity	Rotondo duro opacità pressione
-	Hard Round Pressure Opacity and Flow	Rotondo duro opacità e flusso pressione
-	Hard Round Pressure Size	Rotondo duro dimensione pressione
+	Hard Round Pressure Opacity	Rotondo duro, opacità a pressione
+	Hard Round Pressure Opacity and Flow	Rotondo duro, opacità e flusso a pressione
+	Hard Round Pressure Size	Rotondo duro, dimensione a pressione
 	Hardness	Durezza
 	Hardness:	Durezza:
 	HDR Toning	Mappatura tonale HDR
@@ -1831,7 +1831,7 @@ cameraRaw	Hue	Tonalità
 	Image Size…	Dimensione immagine…
 	Image {n} of {m}	Immagine {n} di {m}
 	Images saved: {written}	Immagini salvate: {written}
-	Images saved: {written} of {count}. Could not be saved: {failed}	Immagini salvate: {written} di {count}. Non è stato possibile salvarne: {failed}
+	Images saved: {written} of {count}. Could not be saved: {failed}	Immagini salvate: {written} di {count}. Immagini non salvate: {failed}
 	Import .GRD	Importa .GRD
 	Import Brush from Image…	Importa pennello da immagine…
 	Import Brushes	Importa pennelli
@@ -1857,12 +1857,12 @@ cameraRaw	Hue	Tonalità
 	Imported {n} shortcuts from {file}. Click OK to keep them.	Importate {n} scorciatoie da {file}. Fai clic su OK per conservarle.
 @plural	Imported {n} style from {file}|Imported {n} styles from {file}	{n} stile importato da {file}|{n} stili importati da {file}
 @plural	Imported {n} swatch from {file}|Imported {n} swatches from {file}	{n} campione importato da {file}|{n} campioni importati da {file}
-	Imported {profile}. It cannot be selected as a working space in Color Settings.	{profile} importato. Non può essere scelto come spazio di lavoro in Impostazioni colore.
+	Imported {profile}. It cannot be selected as a working space in Color Settings.	Profilo {profile} importato. Non è selezionabile come spazio di lavoro in Impostazioni colore.
 	Importing {what} from {file}…	Importazione di {what} da {file}…
 	Importing…	Importazione…
 	Impressionist	Impressionista
 	In	Inizio
-	in	pollici
+	in	poll.
 	In Black	Nero in input
 	In Front	Davanti
 	In White	Bianco in input
@@ -1896,7 +1896,7 @@ cameraRaw	Hue	Tonalità
 	Ink Characteristics	Caratteristiche inchiostro
 	Ink Outlines	Contorni a inchiostro
 	Ink Pen	Penna a inchiostro
-	Ink Wash Sponge	Spugna acquerellata a inchiostro
+	Ink Wash Sponge	Spugna a inchiostro diluito
 	Inner Bevel	Smusso interno
 	Inner Glow	Bagliore interno
 	Inner Shadow	Ombra interna
@@ -1918,7 +1918,7 @@ cameraRaw	Hue	Tonalità
 	Interpret Footage	Interpreta filmato
 	Interpret Footage…	Interpreta filmato…
 	Intersect Mask with Selection	Interseca maschera con la selezione
-	Intersect Mask With Selection	Interseca maschera con selezione
+	Intersect Mask With Selection	Interseca la maschera con la selezione
 	Intersect Shape Areas	Interseca aree forme
 	Intersect with	Interseca con
 	Intersect with selection  ({key})	Interseca con selezione ({key})
@@ -1928,7 +1928,7 @@ cameraRaw	Hue	Tonalità
 	Invalid frame transform	Trasformazione della cornice non valida
 	Invalid guide layout	Layout delle guide non valido
 	Invalid nested file drop	Rilascio di file annidato non valido
-	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	Valore numerico non valido. È richiesto un valore compreso tra {low} e {high}. È stato inserito il valore precedente.
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	Valore numerico non valido. Inserisci un valore compreso tra {low} e {high}. È stato ripristinato il valore precedente.
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Valore numerico non valido. È richiesto un numero intero compreso tra {min}% e {max}%. È stato inserito il valore precedente.
 	Invalid panel layout; restored the default dock	Disposizione dei pannelli non valida; ripristinata quella predefinita
 	Invalid {mode} profile	Profilo {mode} non valido
@@ -1963,13 +1963,13 @@ fontWeight	Italic	Corsivo
 	Keep	Mantieni
 	Keep proportions	Mantieni proporzioni
 	Keep Relative Position During Layer Reordering	Mantieni la posizione relativa durante il riordino dei livelli
-	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.	Mantenere i filtri avanzati? Sì li applica ai pixel dei livelli convertiti; No li scarta.
+	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.	Mantenere i filtri avanzati? Con «Sì», vengono applicati ai pixel dei livelli convertiti. Con «No», vengono scartati.
 	Keep this tab open to retain your brushes.	Tieni aperta questa scheda per conservare i tuoi pennelli.
 	Keep Using CPU	Continua su CPU
 	Keep view in sync	Mantieni vista sincronizzata
 	Keep Waiting	Continua ad aspettare
 	Keeps the current texture when switching presets.	Mantiene la texture corrente quando cambi predefinito.
-	Kept {name}: it could not be moved to the trash ({error})	{name} mantenuto: non è stato possibile spostarlo nel cestino ({error})
+	Kept {name}: it could not be moved to the trash ({error})	«{name}» non è stato spostato nel cestino ed è rimasto al suo posto ({error})
 	Kept {name}: written by another application	{name} mantenuto: scritto da un’altra applicazione
 	Kernel	Kernel
 	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)	Crenatura: metrica, ottica o un valore in 1/1000 em (Alt+←/→ al cursore)
@@ -2003,7 +2003,7 @@ fontWeight	Italic	Corsivo
 	Layer Comp	Composizione livelli
 	Layer Comps	Composizioni livelli
 	Layer Comps to Files	Composizioni livelli in file
-	Layer Comps To Files was successful.	Composizioni livelli in file completato correttamente.
+	Layer Comps To Files was successful.	Esportazione delle composizioni livelli in file completata.
 	Layer Comps to Files…	Composizioni livelli in file…
 	Layer Content Options	Opzioni contenuto livello
 	Layer Content Options…	Opzioni contenuto livello…
@@ -2051,8 +2051,8 @@ cameraData	Lens	Obiettivo
 	Lens Blur	Sfocatura lente
 	Lens Blur…	Sfocatura lente…
 	Lens Correction	Correzione lente
-	Lens Correction needs a lens profile: Match Best Profile or a profile file	Correzione lente richiede un profilo lente: Usa il profilo più adatto o un file di profilo
-	Lens Correction needs at least one source file	Correzione lente richiede almeno un file di origine
+	Lens Correction needs a lens profile: Match Best Profile or a profile file	Per Correzione lente serve un profilo. Attiva la scelta automatica del profilo più adatto o seleziona un file di profilo
+	Lens Correction needs at least one source file	Per Correzione lente serve almeno un file di origine
 	Lens Corrections	Correzioni lente
 	Lens Correction…	Correzione lente…
 	Lens Flare…	Riflesso obiettivo…
@@ -2101,9 +2101,9 @@ cameraRaw	Lights	Toni chiari
 	Link with Layer	Collega con livello
 	Linux display server	Server grafico Linux
 	Liquify	Fluidifica
-	Liquify belongs to a different document	Fluidifica appartiene a un altro documento
+	Liquify belongs to a different document	La sessione di Fluidifica è associata a un altro documento
 	Liquify is not open	Fluidifica non è aperto
-	Liquify was canceled before it was applied.	Fluidifica è stato annullato prima di essere applicato.
+	Liquify was canceled before it was applied.	L'operazione Fluidifica è stata annullata prima di essere applicata.
 	Liquify…	Fluidifica…
 	Live Preview	Anteprima in tempo reale
 	Load	Carica
@@ -2230,7 +2230,7 @@ cameraRaw	Masking	Mascheratura
 	Master	Master
 	Match All	Abbina tutto
 	Match Canvas	Come il quadro
-	Match Case	Maiuscole/minuscole
+	Match Case	Distingui maiuscole e minuscole
 	Match Color	Corrispondenza colore
 	Match Color…	Corrispondenza colore…
 	Match Location	Abbina posizione
@@ -2434,7 +2434,7 @@ layerLabel	No Color	Nessun colore
 	No favorite fonts yet: click the star beside a font to add it.	Ancora nessun font preferito: fai clic sulla stella accanto a un font per aggiungerlo.
 	No fonts match these filters.	Nessun font corrisponde a questi filtri.
 	No Image	Nessuna immagine
-	No layer comp is selected or applied, so nothing was exported.	Nessuna composizione livelli è selezionata o applicata, quindi non è stato esportato nulla.
+	No layer comp is selected or applied, so nothing was exported.	Nessuna composizione livelli è selezionata o applicata. L'esportazione non ha prodotto file.
 	No Layer Comps	Nessuna composizione livelli
 	No Layers	Nessun livello
 	No layers	Nessun livello
@@ -2622,8 +2622,8 @@ document	Orientation	Orientamento
 	Pastel	Pastello
 	Pasting from other apps is unavailable	Incollare da altre app non è disponibile
 	Patch	Toppa
-	Patch destination from source	Destinazione toppa dall'origine
-	Patch source from destination	Origine toppa dalla destinazione
+	Patch destination from source	Correggi la destinazione usando l'origine
+	Patch source from destination	Correggi l'origine usando la destinazione
 	Patch Tool	Strumento Toppa
 	Patch:	Toppa:
 	Path Blur	Sfocatura tracciato
@@ -2673,7 +2673,7 @@ document	Orientation	Orientamento
 	PhotoCraft	PhotoCraft
 	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	PhotoCraft non può accedere agli appunti di sistema in questa sessione. Su Wayland, la sandbox di Flatpak nasconde il protocollo con cui vengono lette le immagini delle altre app.
 	PhotoCraft cannot search for WIA devices yet.	PhotoCraft non può ancora cercare dispositivi WIA.
-	PhotoCraft could not confirm the saved file: {error}. Use Save As to choose an unused filename.	PhotoCraft non è riuscito a confermare il file salvato: {error}. Usa Salva con nome per scegliere un nome di file non usato.
+	PhotoCraft could not confirm the saved file: {error}. Use Save As to choose an unused filename.	PhotoCraft non è riuscito a verificare il file salvato: {error}. Usa Salva con nome e scegli un nome di file libero.
 	PhotoCraft Defaults	Predefiniti di PhotoCraft
 	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?	PhotoCraft ha trovato su questo computer il tuo set di scorciatoie da tastiera {set} di un altro editor di immagini: {n} delle sue scorciatoie differiscono da quelle di PhotoCraft. Importarlo?
 	PhotoCraft is using the CPU image compositor. The window may still use your graphics adapter.	PhotoCraft sta componendo immagini su CPU. La finestra può ancora usare adattatore grafico.
@@ -2841,7 +2841,7 @@ document	Orientation	Orientamento
 	Pucker	Piega
 	Pulled String Mode	Modalità corda tesa
 	Pupil Size	Dimensione pupilla
-	Pupil Size:	Dimensione pupilla:
+	Pupil Size:	Dimensione della pupilla:
 	Puppet Warp	Altera marionetta
 	Puppet Warp is not active	Altera marionetta non attiva
 	Purge	Elimina
@@ -2884,7 +2884,7 @@ cameraRaw	Radius	Raggio
 	Raw Data	Dati grezzi
 	RAW Defaults	Predefiniti RAW
 	Raw Defaults	Predefiniti Raw
-	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.	Predefiniti RAW è impostato per ignorare i file sidecar. Scegli Apri per applicare le tue modifiche.
+	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.	«Predefiniti RAW» è configurato per ignorare i file sidecar. Scegli «Apri» per applicare le modifiche.
 	RAW Defaults…	Predefiniti RAW…
 	Raw Defaults…	Predefiniti Raw…
 	RAW Develop	Sviluppo RAW
@@ -2977,7 +2977,7 @@ fontWeight	Regular	Normale
 	Rename Tool Preset	Rinomina predefinito strumento
 	Rename Tool Preset…	Rinomina predefinito strumento…
 	Render	Rendering
-	Render the pattern as paint dabs for an impressionist effect	Rende il pattern come tocchi di pittura per un effetto impressionista
+	Render the pattern as paint dabs for an impressionist effect	Riproduci il pattern con tocchi di colore per ottenere un effetto impressionista
 	Render Video	Esegui rendering video
 	Render Video…	Esegui rendering video…
 	Rendering Mode	Modalità rendering
@@ -3134,9 +3134,9 @@ cameraRaw	Saturation	Saturazione
 	Save HTML and Images	Salva HTML e immagini
 	Save Image	Salva immagine
 	Save Image Pyramid	Salva piramide immagine
-	Save Images failed: {error}	Salva immagini non riuscito: {error}
-	Save Images stopped. Images saved: {written} of {count}	Salva immagini interrotto. Immagini salvate: {written} di {count}
-	Save Images stopped; the images saved before are kept	Salva immagini interrotto; le immagini salvate in precedenza vengono mantenute
+	Save Images failed: {error}	Salvataggio delle immagini non riuscito: {error}
+	Save Images stopped. Images saved: {written} of {count}	Salvataggio delle immagini interrotto. Immagini salvate: {written} di {count}
+	Save Images stopped; the images saved before are kept	Salvataggio delle immagini interrotto. Le immagini già salvate sono state conservate
 	Save in background	Salva in background
 	Save Path	Salva tracciato
 	Save Pixel Aspect Ratio	Salva proporzioni pixel
@@ -3196,7 +3196,7 @@ cameraRaw	Saturation	Saturazione
 	Scrubby slider acceleration	Accelerazione slider scrubby
 	Scrubby Zoom	Zoom scrubby
 	Seafoam	Schiuma marina
-	Seamless Tones and Colors	Toni e colori senza giunture
+	Seamless Tones and Colors	Toni e colori uniformi
 	Search All Layers	Cerca in tutti i livelli
 	Search All Layers is not available while editing type	Cerca in tutti i livelli non è disponibile durante la modifica del testo
 	Search Brushes	Cerca pennelli
@@ -3215,7 +3215,7 @@ cameraRaw	Saturation	Saturazione
 	Segment Count:	Numero di segmenti:
 	Select	Selezione
 	Select a preset aspect ratio or crop size	Scegli un formato o una dimensione di ritaglio predefiniti
-	Select a tool preset shown in the list first.	Seleziona prima un predefinito strumento mostrato nell'elenco.
+	Select a tool preset shown in the list first.	Prima seleziona un predefinito strumento dall'elenco.
 	Select a type layer or click into text to insert glyphs	Seleziona un livello testo o fai clic nel testo per inserire glifi
 	Select a type layer to edit its character and paragraph settings.	Seleziona un livello testo per modificarne impostazioni carattere e paragrafo.
 	Select All Layers	Seleziona tutti i livelli
@@ -3337,10 +3337,10 @@ cameraRaw	Shadows	Ombre
 	Shell Lower	Conchiglia inferiore
 	Shell Upper	Conchiglia superiore
 	Shift	Maiusc
-	Shift adds to the selection; with the button up it constrains a straight segment.	Maiusc aggiunge alla selezione; con il pulsante rilasciato vincola un segmento rettilineo.
+	Shift adds to the selection; with the button up it constrains a straight segment.	Maiusc aggiunge alla selezione. Con il pulsante del mouse rilasciato, vincola il tracciato a un segmento rettilineo.
 	Shift and Alt change the move options.	Maiusc e Alt cambiano le opzioni di spostamento.
 	Shift and Option change the move options.	Maiusc e Opzione cambiano le opzioni di spostamento.
-	Shift constrains it to 45 degree steps.	Maiusc lo vincola a passi di 45 gradi.
+	Shift constrains it to 45 degree steps.	Maiusc vincola il movimento a incrementi di 45°.
 	Shift Edge	Sposta bordo
 	Shine	Brillantezza
 	Short Strokes	Tracce corte
@@ -3467,9 +3467,9 @@ curves	Smooth	Leviga
 	Soft Pencil	Matita morbida
 	Soft Round	Rotondo morbido
 	Soft Round Large	Rotondo morbido grande
-	Soft Round Pressure Opacity	Rotondo morbido opacità pressione
-	Soft Round Pressure Opacity and Flow	Rotondo morbido opacità e flusso pressione
-	Soft Round Pressure Size	Rotondo morbido dimensione pressione
+	Soft Round Pressure Opacity	Rotondo morbido, opacità a pressione
+	Soft Round Pressure Opacity and Flow	Rotondo morbido, opacità e flusso a pressione
+	Soft Round Pressure Size	Rotondo morbido, dimensione a pressione
 	Software	Software
 	Software adapter	Scheda software
 	Solarized	Solarized
@@ -3520,7 +3520,7 @@ curves	Smooth	Leviga
 	Split Warp Vertically	Dividi altera verticalmente
 	Split:	Divisione:
 	Sponge	Spugna
-	Sponge Texture	Texture spugna
+	Sponge Texture	Texture a spugna
 	Sponge Tool	Strumento Spugna
 	Spot	Faretto
 	Spot Channel	Canale tinta piatta
@@ -3664,7 +3664,7 @@ cameraRaw	Texture	Texture
 	Textures	Texture
 	Texturizer	Texturizzatore
 	Thaw Mask	Scongela maschera
-	The active document changed while Check Spelling was open	Il documento attivo è cambiato mentre Controlla ortografia era aperto
+	The active document changed while Check Spelling was open	Il documento attivo è cambiato mentre era aperta la finestra Controlla ortografia
 	The active document changed. Return to the original document or reopen the dialog.	Il documento attivo è cambiato. Torna al documento originale o riapri la finestra.
 	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	Il livello attivo non ha pixel qui: attiva Campiona tutti i livelli o seleziona un livello con pixel
 	the active layer's path is locked or hidden	il tracciato del livello attivo è bloccato o nascosto
@@ -3679,10 +3679,10 @@ cameraRaw	Texture	Texture
 	The document does not have an embedded colour profile. Working space: {working}.	Il documento non ha un profilo colore incorporato. Spazio di lavoro: {working}.
 	The document has an embedded colour profile that does not match the working space.\nEmbedded: {embedded}\nWorking: {working}	Il documento ha un profilo colore incorporato che non corrisponde allo spazio di lavoro.\nIncorporato: {embedded}\nDi lavoro: {working}
 	The document is closed	Il documento è chiuso
-	The document name must be text.	Il nome del documento deve essere testo.
+	The document name must be text.	Il nome del documento deve essere una stringa di testo.
 	The document or selected layers changed. Please request deletion again.	Il documento o i livelli selezionati sono cambiati. Richiedi nuovamente l’eliminazione.
 	The document or Smart Filter changed. Reopen its dialog.	Il documento o il filtro avanzato è cambiato. Riapri la sua finestra di dialogo.
-	The document this question was about is no longer the active document, so nothing was cropped.	Il documento a cui si riferiva questa domanda non è più il documento attivo, quindi non è stato ritagliato nulla.
+	The document this question was about is no longer the active document, so nothing was cropped.	Il documento a cui si riferiva la richiesta non è più attivo. Non è stato applicato alcun ritaglio.
 	The document “{name}” does not have an embedded {mode} profile.	Il documento “{name}” non ha un profilo {mode} incorporato.
 	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	Il documento “{name}” ha un profilo colore incorporato che non corrisponde allo spazio di lavoro {mode} corrente.
 	The document “{name}” may be damaged.	Il documento “{name}” potrebbe essere danneggiato.
@@ -3690,12 +3690,12 @@ cameraRaw	Texture	Texture
 	The fastest and the softest, with color fringing on fine detail.	Il più veloce e il più morbido, con frange di colore nei dettagli fini.
 	The file could not be opened.	Impossibile aprire il file.
 	The file could not be saved.	Impossibile salvare il file.
-	The file is empty: it has no first line of variable names.	Il file è vuoto: non ha una prima riga con i nomi delle variabili.
-	The file is reserved by another editor.	Il file è riservato da un altro editor.
-	The file was written. PhotoCraft could not renew its update claim: {error}	Il file è stato scritto. PhotoCraft non è riuscito a rinnovare la sua richiesta di aggiornamento: {error}
+	The file is empty: it has no first line of variable names.	Il file è vuoto: manca la prima riga con i nomi delle variabili.
+	The file is reserved by another editor.	Il file è riservato per la modifica da un altro editor.
+	The file was written. PhotoCraft could not renew its update claim: {error}	Il file è stato scritto. PhotoCraft non è riuscito a rinnovare la riserva sul file durante l'aggiornamento: {error}
 	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	Per procedere il livello di riempimento deve essere rasterizzato. Il riempimento non sarà più modificabile. Rasterizzare il livello?
-	The first line lists fewer names than the document has variables.	La prima riga elenca meno nomi delle variabili che ha il documento.
-	The first line lists more names than the document has variables.	La prima riga elenca più nomi delle variabili che ha il documento.
+	The first line lists fewer names than the document has variables.	Il numero di nomi nella prima riga è inferiore al numero di variabili del documento.
+	The first line lists more names than the document has variables.	Il numero di nomi nella prima riga è superiore al numero di variabili del documento.
 	The frame is locked	La cornice è bloccata
 	The frame is unavailable	La cornice non è disponibile
 	The GPU compositor is still being prepared	The GPU compositor is still being prepared
@@ -3704,21 +3704,21 @@ cameraRaw	Texture	Texture
 	The History Brush source was deleted: set a new source in the History panel	L'origine del pennello storia è stata eliminata: imposta una nuova origine nel pannello Cronologia
 	The keyboard shortcut set was not imported: {error}	Il set di scorciatoie da tastiera non è stato importato: {error}
 	The layer or its mask changed. Drag the mask onto the Trash again.	Il livello o la sua maschera è cambiato. Trascina di nuovo la maschera nel cestino.
-	The layers don't overlap enough to find an alignment. Images meant to be aligned should overlap by about 40%.	I livelli non si sovrappongono abbastanza per trovare un allineamento. Le immagini da allineare dovrebbero sovrapporsi per circa il 40%.
+	The layers don't overlap enough to find an alignment. Images meant to be aligned should overlap by about 40%.	I livelli non si sovrappongono a sufficienza per l'allineamento. Le immagini da allineare dovrebbero sovrapporsi del 40% circa.
 	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.	I livelli richiedono {needed} di memoria GPU e possono occuparne {budget}, quindi le modifiche che ridisegnano tutto il documento lo fanno sulla CPU. Fai clic per impostare Memoria GPU.
 	The measurement scale changed. Place the scale marker again.	La scala di misurazione è cambiata. Inserisci di nuovo l'indicatore di scala.
 	The name in the save dialog was “{name}”.	Il nome nella finestra di salvataggio era “{name}”.
-	The New Tool Preset dialog is already open for another tool. Close it first.	La finestra Nuovo predefinito strumento è già aperta per un altro strumento. Chiudila prima.
+	The New Tool Preset dialog is already open for another tool. Close it first.	La finestra Nuovo predefinito strumento è già aperta per un altro strumento. Chiudila prima di continuare.
 	The path was discarded	Il tracciato è stato scartato
 	The path was kept as the Work Path	Il tracciato è stato conservato come tracciato di lavoro
 	The plug-in {id} is not installed.	Il plug-in {id} non è installato.
 	The saved RAW color profile is unavailable. The image opened in Display P3.	Il profilo colore RAW salvato non è disponibile. L'immagine è stata aperta in Display P3.
-	The selected components have no width or height to resize	I componenti selezionati non hanno larghezza o altezza da ridimensionare
+	The selected components have no width or height to resize	I componenti selezionati hanno larghezza o altezza pari a zero
 	The smart object changed before it could be converted.	L'oggetto avanzato è cambiato prima che potesse essere convertito.
-	The spacebar switches to the navigation tools.	La barra spaziatrice passa agli strumenti di navigazione.
+	The spacebar switches to the navigation tools.	Premi la barra spaziatrice per passare agli strumenti di navigazione.
 	The system color picker could not open, so the built-in Color Picker is shown.	Non è stato possibile aprire il selettore colore di sistema, quindi viene mostrato il Selettore colore integrato.
-	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	Il livello di testo “{name}” è nascosto e non può essere cercato.  Saltare il livello nascosto e continuare la ricerca?
-	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?	Il livello di testo “{name}” è bloccato e non può essere cercato.  Saltare il livello bloccato e continuare la ricerca?
+	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	Non puoi cercare nel livello di testo «{name}» perché è nascosto. Vuoi saltarlo e continuare la ricerca?
+	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?	Non puoi cercare nel livello di testo «{name}» perché è bloccato. Vuoi saltarlo e continuare la ricerca?
 	The tool preset list is full. Delete some presets first.	L'elenco dei predefiniti strumento è pieno. Elimina prima alcuni predefiniti.
 	The transform couldn't be applied.	Impossibile applicare la trasformazione.
 	The Type editor could not paste	L'editor del testo non è riuscito a incollare
@@ -3732,11 +3732,11 @@ cameraRaw	Texture	Texture
 	Thin	Sottile
 fontWeight	Thin	Sottile
 	This adjustment ({key}) is kept as imported and can't be edited yet.	Questa regolazione ({key}) resta come è stata importata e non si può ancora modificare.
-	This bleed does not fit the print layout.	Questa abbondanza non entra nel layout di stampa.
+	This bleed does not fit the print layout.	Questa abbondanza non è compatibile con il layout di stampa.
 	This document's layers need {needed} but may hold {budget}: whole-document redraws use the CPU	I livelli di questo documento richiedono {needed} ma possono occupare {budget}: i ridisegni dell'intero documento usano la CPU
 	This document's layers: {needed} of {budget} for layers	Livelli di questo documento: {needed} su {budget} per i livelli
 	This file can't be imported as data sets.	Questo file non può essere importato come set di dati.
-	This filter's record names no plug-in.	Il record di questo filtro non indica alcun plug-in.
+	This filter's record names no plug-in.	La voce registrata per questo filtro non specifica alcun plug-in.
 	This layer must be rasterized before proceeding.	Per procedere il livello deve essere rasterizzato.
 	This Layer:	Questo livello:
 	This redraw took {seconds} s on the CPU.	Questo ridisegno sulla CPU ha richiesto {seconds} s.
@@ -3770,7 +3770,7 @@ fontWeight	Thin	Sottile
 cameraRaw	Tint	Tinta
 	Tiny	Minuscolo
 	Tiny Lens	Lente minuscola
-	Tip cell	Cella punta
+	Tip cell	Cella della punta
 	Titling Alternates	Alternative per titoli
 	To Center	Verso il centro
 	To drop files, start PhotoCraft under XWayland: `{command}`	Per trascinare file, avvia PhotoCraft sotto XWayland: `{command}`
@@ -3885,7 +3885,7 @@ cameraRaw	Tint	Tinta
 	URLs	URL
 	Use	Usa
 	Use additional plugins folder	Usa cartella plugin aggiuntiva
-	Use Black Point Compensation	Usa compensazione punto nero
+	Use Black Point Compensation	Usa la compensazione del punto nero
 	Use Classic Mode	Usa modalità classica
 	Use Custom Color	Usa colore personalizzato
 	Use Default Masks on Fill Layers	Usa maschere predefinite sui livelli di riempimento
@@ -3899,13 +3899,13 @@ cameraRaw	Tint	Tinta
 	Use Legacy	Usa legacy
 	Use legacy free transform	Usa trasformazione libera legacy
 	Use Measurement Scale	Usa scala misurazione
-	Use merged data to determine areas to erase	Usa dati uniti per determinare le aree da cancellare
+	Use merged data to determine areas to erase	Usa i dati combinati dei livelli per determinare le aree da cancellare
 	Use Pattern	Usa pattern
-	Use pattern to fill the selected area and patch it	Usa il pattern per riempire l'area selezionata e applicarvi la toppa
+	Use pattern to fill the selected area and patch it	Riempi l'area selezionata con il pattern per applicare la toppa
 	Use PhotoCraft File Picker	Usa il selettore file di PhotoCraft
 	Use Previous Layer to Create Clipping Mask	Usa il livello precedente per creare una maschera di ritaglio
 	Use previous layer to create clipping mask	Usa il livello precedente per creare una maschera di ritaglio
-	Use same offset for each stroke	Usa lo stesso spostamento per ogni tratto
+	Use same offset for each stroke	Usa lo stesso offset per ogni tratto
 	Use Selection In Source	Usa selezione nella sorgente
 	Use Selection In Target	Usa selezione nella destinazione
 	Use shift key for tool switch	Usa Maiusc per cambio strumento
@@ -3976,7 +3976,7 @@ cameraRaw	Vibrance	Vividezza
 	Water Paper	Carta bagnata
 	Watercolor	Acquerello
 	Watercolor Wash	Acquerello diluito
-	Watercolor Wet Edges	Acquerello bordi bagnati
+	Watercolor Wet Edges	Acquerello con bordi bagnati
 	Watercolour look: lighter interior, darker rims.	Effetto acquerello: interno più chiaro, bordi più scuri.
 	Wavelength Max	Lunghezza d'onda max.
 	Wavelength Min	Lunghezza d'onda min.
@@ -3997,10 +3997,10 @@ cameraRaw	Vibrance	Vividezza
 	Western (ISO Latin 1)	Occidentale (ISO Latin 1)
 	Western (Mac OS Roman)	Occidentale (Mac OS Roman)
 	Wet Edges	Bordi bagnati
-	Wet Media Brushes	Pennelli per media umidi
+	Wet Media Brushes	Pennelli per tecniche a umido
 	Wetness	Bagnato
 	Wetness Jitter	Variazione bagnato
-	When this option is on, source files will be opened from the source folder only by open steps in the action. If there are no open steps, no files will be opened.	Quando questa opzione è attiva, i file di origine vengono aperti dalla cartella di origine solo dai passaggi di apertura dell'azione. Se non ci sono passaggi di apertura, non viene aperto alcun file.
+	When this option is on, source files will be opened from the source folder only by open steps in the action. If there are no open steps, no files will be opened.	Quando questa opzione è attiva, i file vengono aperti dalla cartella di origine solo quando l'azione esegue un passaggio «Apri». Se l'azione non contiene passaggi «Apri», non viene aperto alcun file.
 	white	bianco
 	White balance	Bilanciamento del bianco
 	White Balance: As Shot	Bilanciamento bianco: Come scattato
@@ -4063,8 +4063,8 @@ navigator	Zoom	Zoom
 	{added}, {removed} subtracted	{added}, {removed} sottratti
 	{file} is not a style library (.asl)	{file} non è una libreria di stili (.asl)
 	{index} of {total}	{index} di {total}
-	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} non è una scelta rapida valida.  Le scelte rapide dei comandi di menu devono includere Ctrl e/o un tasto F.
-	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{key} non è una scelta rapida valida.  Per le scelte rapide degli strumenti puoi usare solo A-Z.
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} non è una scelta rapida valida. Le scelte rapide dei comandi di menu devono includere Ctrl, un tasto funzione (F) o entrambi.
+	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{key} non è una scelta rapida valida. Per gli strumenti puoi usare solo le lettere da A a Z.
 	{key} to subtract	{key} per sottrarre
 	{key}-click to set the source	{key}-clic per impostare sorgente
 	{label} is not available: {reason}	{label} non è disponibile: {reason}
@@ -4075,10 +4075,10 @@ navigator	Zoom	Zoom
 	{mode} Color · {bits} bit	Colore {mode} · {bits} bit
 	{name} (Photoshop)	{name} (Photoshop)
 	{name} ({width} × {height})	{name} ({width} × {height})
-	{name} ({w} by {h} pixels)	{name} ({w} per {h} pixel)
-	{name} ({w} by {h} pixels, {mode} mode)	{name} ({w} per {h} pixel, modalità {mode})
+	{name} ({w} by {h} pixels)	{name} ({w} × {h} pixel)
+	{name} ({w} by {h} pixels, {mode} mode)	{name} ({w} × {h} pixel, modalità {mode})
 	{name} can't keep everything in this document	{name} non può conservare tutto il contenuto di questo documento
-	{name} moved to {group}, position {position}.	{name} spostato in {group}, posizione {position}.
+	{name} moved to {group}, position {position}.	«{name}» è stato spostato nel gruppo «{group}», in posizione {position}.
 	{name} options	Opzioni {name}
 	{name} Properties	Proprietà {name}
 	{name} was changed by another app after it was opened or saved here.	{name} è stato modificato da un'altra app dopo essere stato aperto o salvato qui.
